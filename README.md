@@ -229,8 +229,8 @@ If you use this code in your research, please cite:
 ```bibtex
 @software{robotic_arm_td3,
   title={Robotic Arm RL - TD3 Implementation},
-  author={Your Name},
+  author={medboughrara},
   year={2026},
-  url={https://github.com/yourusername/robotic-arm-rl}
+  url={https://github.com/medboughrara/Robotic-Arm-RL-TD3-Implementation-Open_door}
 }
 ```

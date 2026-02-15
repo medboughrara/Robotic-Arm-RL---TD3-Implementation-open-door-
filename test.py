@@ -34,16 +34,16 @@ if __name__ == "__main__":
 
 
     actor_learningrate = 0.001
-    critic_learningrate = 0.001
+    critic_learningrate = 0.002
     batch_size = 128
     layer1_size = 256
-    layer2_size = 128
+    layer2_size = 256
     
     agent = Agent(actor_learningrate=actor_learningrate, critic_learningrate=critic_learningrate,  tau=0.005,input_dims=env.observation_space.shape, env=env, 
                     n_actions=env.action_space.shape[0],layer1_size=layer1_size, layer2_size=layer2_size, batch_size=batch_size)
 
 
-    n_games =3
+    n_games =30
     best_score = 0
     episode_identifier = f"0 - actor_learning_rate = {actor_learningrate} - critic_learningrate = {critic_learningrate} layer1_size = {layer1_size} layer2_size = {layer2_size}"
 
@@ -62,6 +62,6 @@ if __name__ == "__main__":
             env.render()
             score += reward
             observation = next_observation
-            time.sleep(0.03)
+            
 
         print(f"Episode {i} score: {score}")

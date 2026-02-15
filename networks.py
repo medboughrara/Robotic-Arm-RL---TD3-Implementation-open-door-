@@ -45,7 +45,7 @@ class CriticNetwork(nn.Module):
         T.save(self.state_dict(), self.checkpoint_file)
 
     def load_checkpoint(self):
-        T.load_state_dict(self.state_dict(), self.checkpoint_file)
+        self.load_state_dict(T.load(self.checkpoint_file))
 
 
 
@@ -91,4 +91,4 @@ class ActorNetwork(nn.Module):
         T.save(self.state_dict(), self.checkpoint_file)
 
     def load_checkpoint(self):
-        T.load_state_dict(self.state_dict(), self.checkpoint_file)
+        self.load_state_dict(T.load(self.checkpoint_file))

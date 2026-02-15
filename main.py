@@ -45,9 +45,9 @@ if __name__ == "__main__":
                     n_actions=env.action_space.shape[0],layer1_size=layer1_size, layer2_size=layer2_size, batch_size=batch_size)
 
     writer = SummaryWriter('logs')
-    n_games =600
+    n_games =1100
     best_score = 0
-    episode_identifier = f"0 - actor_learning_rate = {actor_learningrate} - critic_learningrate = {critic_learningrate} layer1_size = {layer1_size} layer2_size = {layer2_size}"
+    episode_identifier = f"1 - actor_learning_rate = {actor_learningrate} - critic_learningrate = {critic_learningrate} layer1_size = {layer1_size} layer2_size = {layer2_size}"
 
     # Load models only in test mode
     if args.test:
